@@ -1,0 +1,1 @@
+YT Setting -> Tweaks (uYouPlus) -> Disable Google sign-in fix.
