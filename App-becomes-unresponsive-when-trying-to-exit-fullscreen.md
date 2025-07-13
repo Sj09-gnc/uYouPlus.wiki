@@ -1,0 +1,1 @@
+uYou -> Settings -> Video Player -> Playback Speed Controls (Should be disabled).
